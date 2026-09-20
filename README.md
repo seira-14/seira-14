@@ -1,6 +1,6 @@
 # Hi, I'm Alifah
 
-Information Systems student from Indonesia with an interest in **Data Mining, Data Science, AI, and Software Development**.
+Information Systems student from Indonesia with an interest in **Data Mining, Data Science, AI, Mobile and Website Development**.
 
 I enjoy building applications, working with data, and exploring how AI can be integrated into real-world software.
 
