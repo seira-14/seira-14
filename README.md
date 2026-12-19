@@ -14,9 +14,9 @@ npx skills add seira-14/unslop
 
 ## Other projects
 
-- **[CapyMood](https://github.com/seira-14/CapyMood2.0)** — Flutter mood tracking app with a capybara companion: mood tracker, daily journal, mood history, dark mode, and encouraging messages. Built with Flutter, Dart, and Rive.
-- **Spendly** — personal finance management application.
-- **Calculator** — calculator app with two modes and scientific functions.
+- **[CapyMood](https://github.com/seira-14/CapyMood1.0)** — Flutter mood tracker app with a capybara companion: daily mood log, journal, mood history, statistics chart, and light/dark mode. Built with Flutter and Dart.
+- **[Spendly](https://github.com/seira-14/spendly)** — personal finance management app built with Flutter (frontend) and Laravel (backend), with MySQL and Firebase Auth.
+- **[Calculator](https://github.com/seira-14/Calculator-2.0)** — Flutter calculator app with Cute and Dark themes and scientific functions.
 
 ## Tech stack
 
